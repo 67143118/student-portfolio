@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Login</li>
+      <li>Rectangle</li>
+    </ul>
+  </nav>
+
+  <!-- Content -->
+  <div class="container">
+    <h1>Student Portfolio</h1>
+
+    <h2>Form Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="checkLogin()">Login</button>
+    <p id="loginResult"></p>
+
+    <h2>คำนวณพื้นที่สี่เหลี่ยมผืนผ้า</h2>
+    <input type="number" id="width" placeholder="ความกว้าง">
+    <input type="number" id="height" placeholder="ความยาว">
+    <button onclick="calcArea()">คำนวณ</button>
+    <p id="areaResult"></p>
+  </div>
+  <h1 id="typeText"></h1>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

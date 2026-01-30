@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #2b004f);
+  color: white;
+}
+
+/* Navbar */
+nav {
+  background: #0a0a0a;
+  padding: 15px;
+  border-bottom: 2px solid #7a1cff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav ul li:hover {
+  color: #b388ff;
+}
+
+/* Main container */
+.container {
+  background: #111;
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(122,28,255,0.4);
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #b388ff;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #e0d4ff;
+  margin-top: 30px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  background: #1c1c1c;
+  border: 1px solid #333;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus {
+  border-color: #7a1cff;
+  box-shadow: 0 0 10px rgba(122,28,255,0.6);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #7a1cff, #4b0082);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 25px rgba(122,28,255,0.7);
+}
+
+/* Result text */
+p {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #b388ff;
+}
+.profile {
+  margin-bottom: 25px;
+}
+
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7a1cff;
+  box-shadow: 0 0 20px rgba(122,28,255,0.7);
+}
+
+.profile h3 {
+  margin: 10px 0 0;
+  color: #ffffff;
+}
+
+.profile p {
+  margin: 5px 0;
+  color: #b388ff;
+  font-size: 14px;
+}
+
+#typeText {
+  text-align: center;   /* ← ตัวอักษรอยู่ตรงกลาง */
+  font-size: 48px;
+  color: #b388ff;
+}
+
+#typeText {
+  text-align: center;
+  font-size: 48px;
+  color: #b388ff;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
